@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="waspy_yellow">#fcba03</color>
+    <color name="waspy_fondo">#e0cc92</color>
+    <color name="waspy_black">#212121</color>
+    <color name="waspy_text_on_black">#FFFFFF</color>
+    <color name="waspy_red_sos">#D32F2F</color>
+</resources>

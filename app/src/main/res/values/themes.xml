@@ -1,0 +1,97 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.TrabajoFinalGrado" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/waspy_black</item>
+        <item name="colorPrimaryVariant">@color/waspy_yellow</item>
+        <item name="colorOnPrimary">@color/waspy_yellow</item>
+
+        <item name="colorSecondary">@color/waspy_black</item>
+        <item name="colorOnSecondary">@color/waspy_yellow</item>
+    </style>
+
+    <style name="Theme.TrabajoFinalGrado" parent="Base.Theme.TrabajoFinalGrado" />
+
+    <style name="Theme.TrabajoFinalGrado.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.TrabajoFinalGrado.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.TrabajoFinalGrado.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+    <style name="Waspy.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/waspy_black</item>
+        <item name="android:textColor">@color/waspy_yellow</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Waspy.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/waspy_black</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="android:textColor">@color/waspy_black</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="rippleColor">@color/waspy_yellow</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+    </style>
+
+    <style name="Waspy.Button.SOS" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/waspy_red_sos</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">100dp</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="elevation">10dp</item>
+    </style>
+
+    <style name="Waspy.FAB" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/waspy_black</item>
+        <item name="tint">@color/waspy_yellow</item>
+        <item name="borderWidth">0dp</item>
+        <item name="elevation">6dp</item>
+        <item name="pressedTranslationZ">12dp</item>
+    </style>
+
+    <style name="Waspy.InputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/waspy_black</item>
+        <item name="helperTextTextColor">@color/waspy_black</item>
+        <item name="android:textColorHint">@color/waspy_black</item>
+        <item name="hintTextColor">@color/waspy_black</item>
+
+        <item name="materialThemeOverlay">@style/Waspy.InputOverlays</item>
+    </style>
+
+    <style name="Waspy.InputOverlays" parent="">
+        <item name="colorPrimary">@color/waspy_black</item>
+        <item name="colorOnSurface">@color/waspy_black</item>
+    </style>
+
+    <style name="Waspy.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">4dp</item>
+
+    </style>
+
+    <style name="Waspy.Control" parent="Widget.MaterialComponents.CompoundButton.CheckBox">
+        <item name="buttonTint">@color/waspy_black</item>
+        <item name="android:textColor">@color/black</item>
+
+    </style>
+
+    <style name="Waspy.Radio" parent="Widget.MaterialComponents.CompoundButton.RadioButton">
+        <item name="buttonTint">@color/waspy_black</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="Waspy.Calendar.Text" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>

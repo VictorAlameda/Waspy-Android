@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/waspy_fondo"
+    tools:context=".citas.Citas">
+
+    <com.prolificinteractive.materialcalendarview.MaterialCalendarView
+        android:id="@+id/calendar_view_citas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:mcv_dateTextAppearance="@style/Waspy.Calendar.Text"
+        app:mcv_headerTextAppearance="@style/Waspy.Calendar.Text"
+        app:mcv_selectionColor="@color/waspy_black"
+        app:mcv_showOtherDates="all"
+        app:mcv_weekDayTextAppearance="@style/Waspy.Calendar.Text" />
+
+    <TextView
+        android:id="@+id/textview_citas_del_dia"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/calendar_view_citas"
+        android:paddingStart="16dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="16dp"
+        android:text="Citas para hoy:"
+        android:textAppearance="@style/TextAppearance.MaterialComponents.Headline6"
+        android:textColor="@color/black" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_citas_del_dia"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/textview_citas_del_dia"
+        android:padding="8dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:listitem="@layout/item_list_citas" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_anadir_cita"
+        style="@style/Waspy.FAB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="16dp"
+        android:contentDescription="Añadir Cita"
+        android:src="@drawable/vector_add_medicamento" />
+
+</RelativeLayout>

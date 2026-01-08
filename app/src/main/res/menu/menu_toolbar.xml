@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <item
+        android:id="@+id/tool_perfil"
+        android:icon="@drawable/vector_tool_perfil"
+        android:title="Perfil"
+        app:showAsAction="always"/>
+
+    <item
+        android:id="@+id/tool_contact"
+        android:icon="@drawable/vector_tool_contacto"
+        android:title="Contacto"
+        app:showAsAction="always" />
+
+
+
+</menu>

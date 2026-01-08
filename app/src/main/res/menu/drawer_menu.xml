@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_rescate" android:icon="@drawable/vector_sos_btn"
+            android:title="Señal Rescate" />
+        <item
+            android:id="@+id/nav_citas" android:icon="@drawable/vector_citas_btn"
+            android:title="Futuras Citas" />
+        <item
+            android:id="@+id/nav_medicamentos" android:icon="@drawable/vector_medicina_btn"
+            android:title="Medicamentos" />
+        <item
+            android:id="@+id/nav_tratamientos" android:icon="@drawable/vector_tratamientos_btn"
+            android:title="Tratamientos" />
+    </group>
+
+    <group android:id="@+id/group_secondary">
+        <item
+            android:id="@+id/nav_acerca_de" android:icon="@drawable/vector_acercade_btn"
+            android:title="Acerca de" />
+        <item
+            android:id="@+id/nav_salir" android:icon="@drawable/vector_salir_btn"
+            android:title="Salir" />
+    </group>
+</menu>
